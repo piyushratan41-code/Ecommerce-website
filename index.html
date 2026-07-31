@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ShopEasy | CodeAlpha E-commerce</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🛍️ ShopEasy</div>
+    <nav>
+      <span id="cartBtn">🛒 Cart (<span id="cartCount">0</span>)</span>
+      <span id="ordersBtn">📦 My Orders</span>
+      <span id="authArea"></span>
+    </nav>
+  </header>
+
+  <main id="app">
+    <section id="productsView">
+      <h1>Featured Products</h1>
+      <div id="productGrid" class="grid"></div>
+    </section>
+
+    <section id="cartView" class="hidden">
+      <h1>Your Cart</h1>
+      <div id="cartItems"></div>
+      <div class="cart-total">Total: ₹<span id="cartTotal">0</span></div>
+      <button id="checkoutBtn" class="btn">Proceed to Checkout</button>
+      <button class="btn secondary" onclick="showView('products')">← Continue Shopping</button>
+    </section>
+
+    <section id="ordersView" class="hidden">
+      <h1>My Orders</h1>
+      <div id="ordersList"></div>
+      <button class="btn secondary" onclick="showView('products')">← Continue Shopping</button>
+    </section>
+
+    <section id="authView" class="hidden">
+      <div class="auth-box">
+        <h2 id="authTitle">Login</h2>
+        <input id="authName" placeholder="Full Name" class="hidden">
+        <input id="authEmail" placeholder="Email">
+        <input id="authPassword" type="password" placeholder="Password">
+        <button class="btn" id="authSubmit">Login</button>
+        <p id="authSwitch">Don't have an account? <a href="#" id="authSwitchLink">Register</a></p>
+        <p id="authError" class="error"></p>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="hidden"></div>
+  <script src="app.js"></script>
+</body>
+</html>
